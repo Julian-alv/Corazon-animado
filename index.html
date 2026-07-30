@@ -1,9 +1,12 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Para Ti ❤️</title>
+
+<title>Para Ti 💙</title>
 
 <style>
 
@@ -14,62 +17,194 @@
 }
 
 body{
-    background: linear-gradient(135deg, #cfe8ff, #a9d6ff);
-    height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    overflow:hidden;
+
+    background:linear-gradient(135deg,#d6ecff,#b8e0ff);
+
     font-family:Arial, Helvetica, sans-serif;
+
+    overflow:hidden;
+
 }
 
-.contenedor{
-    text-align:center;
+/* ---------- PANTALLAS ---------- */
+
+#pantalla1,
+#pantalla2{
+
+    width:100vw;
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
 }
+
+#pantalla2{
+
+    display:none;
+
+}
+
+/* ---------- TITULO ---------- */
+
+.titulo{
+
+    font-size:90px;
+
+    color:white;
+
+    font-weight:bold;
+
+    text-shadow:4px 4px 10px rgba(0,0,0,.3);
+
+    margin-bottom:50px;
+
+}
+
+/* ---------- CORAZON ---------- */
 
 .corazon{
-    font-size:450px;
+
+    font-size:250px;
+
+    cursor:pointer;
+
     animation:latido 1s infinite;
-    line-height:1;
+
+    user-select:none;
+
 }
+
+.tocame{
+
+    margin-top:20px;
+
+    color:white;
+
+    font-size:40px;
+
+    font-weight:bold;
+
+}
+
+/* ---------- GIF ---------- */
+
+.gif{
+
+    width:450px;
+
+    animation:aparecer 1s;
+
+}
+
+/* ---------- NOMBRE ---------- */
 
 .nombre{
+
+    margin-top:20px;
+
     color:white;
-    font-size:90px;
+
+    font-size:80px;
+
     font-weight:bold;
-    text-align:center;
-    margin-top:-20px;
-    text-shadow:4px 4px 12px rgba(0,0,0,0.4);
+
+    text-shadow:4px 4px 10px rgba(0,0,0,.3);
+
 }
 
+/* ---------- MENSAJE ---------- */
+
 .mensaje{
-    color:white;
-    font-size:35px;
-    text-align:center;
+
     margin-top:20px;
+
+    color:white;
+
+    font-size:35px;
+
+    text-align:center;
+
+    text-shadow:2px 2px 5px rgba(0,0,0,.2);
+
 }
+
+/* ---------- ANIMACIONES ---------- */
 
 @keyframes latido{
 
-    0%{
-        transform:scale(1);
-    }
+0%{
 
-    25%{
-        transform:scale(1.15);
-    }
+transform:scale(1);
 
-    50%{
-        transform:scale(1);
-    }
+}
 
-    75%{
-        transform:scale(1.15);
-    }
+25%{
 
-    100%{
-        transform:scale(1);
-    }
+transform:scale(1.18);
+
+}
+
+50%{
+
+transform:scale(1);
+
+}
+
+75%{
+
+transform:scale(1.18);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+@keyframes aparecer{
+
+from{
+
+opacity:0;
+
+transform:scale(.8);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+.fade{
+
+animation:desaparecer .8s forwards;
+
+}
+
+@keyframes desaparecer{
+
+to{
+
+opacity:0;
+
+transform:scale(.9);
+
+}
 
 }
 
@@ -79,13 +214,56 @@ body{
 
 <body>
 
-<div class="contenedor">
-    <div class="corazon">❤️</div>
-    <div class="nombre">Andres</div>
-    <div class="mensaje">
-        El mejor amigo del mundo 💖
+<!-- PRIMERA PANTALLA -->
+
+<div id="pantalla1">
+
+    <div class="titulo">
+        TE QUIERO 💙
     </div>
+
+    <div class="corazon" onclick="abrirRegalo()">
+        ❤️
+    </div>
+
+    <div class="tocame">
+        Toca el corazón
+    </div>
+
 </div>
 
+<!-- SEGUNDA PANTALLA -->
+
+<div id="pantalla2">
+
+    <img src="gif.gif" class="gif">
+
+    <div class="nombre">
+        JAJAJAJAJAJA
+    </div>
+
+</div>
+
+<script>
+
+function abrirRegalo(){
+
+    let pantalla1=document.getElementById("pantalla1");
+
+    pantalla1.classList.add("fade");
+
+    setTimeout(function(){
+
+        pantalla1.style.display="none";
+
+        document.getElementById("pantalla2").style.display="flex";
+
+    },700);
+
+}
+
+</script>
+
 </body>
+
 </html>
