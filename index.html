@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Ti ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: linear-gradient(135deg, #cfe8ff, #a9d6ff);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.contenedor{
+    text-align:center;
+}
+
+.corazon{
+    font-size:450px;
+    animation:latido 1s infinite;
+    line-height:1;
+}
+
+.nombre{
+    color:white;
+    font-size:90px;
+    font-weight:bold;
+    text-align:center;
+    margin-top:-20px;
+    text-shadow:4px 4px 12px rgba(0,0,0,0.4);
+}
+
+.mensaje{
+    color:white;
+    font-size:35px;
+    text-align:center;
+    margin-top:20px;
+}
+
+@keyframes latido{
+
+    0%{
+        transform:scale(1);
+    }
+
+    25%{
+        transform:scale(1.15);
+    }
+
+    50%{
+        transform:scale(1);
+    }
+
+    75%{
+        transform:scale(1.15);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="contenedor">
+    <div class="corazon">❤️</div>
+    <div class="nombre">Andres</div>
+    <div class="mensaje">
+        El mejor amigo del mundo 💖
+    </div>
+</div>
+
+</body>
+</html>
